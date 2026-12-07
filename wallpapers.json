@@ -1,122 +1,122 @@
 [
   {
-    "title": "The Herring Net",
-    "author": "Winslow Homer · 1885",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Stacks of Wheat (End of Day, Autumn)",
-    "author": "Claude Monet · 1890–91",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Equestrienne (At the Cirque Fernando)",
-    "author": "Henri de Toulouse-Lautrec · 1887–88",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/65db9e21-83c3-1cc6-7240-1e1996d87f52/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Waterloo Bridge, Gray Weather",
-    "author": "Claude Monet · 1900",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Stacks of Wheat (End of Summer)",
-    "author": "Claude Monet · 1890–91",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Woman at Her Toilette",
-    "author": "Berthe Morisot · 1875–80",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Man with Lance Riding through the Snow",
-    "author": "Adolphe Schreyer · c. 1880",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/fa96ef54-c3b1-8f4d-390a-219f7bc64c4a/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Final Study for \"Bathers at Asnières\"",
-    "author": "Georges Seurat · 1883",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/1db67905-d421-95bf-1e91-4b60dd776886/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Charing Cross Bridge, London",
-    "author": "Claude Monet · 1901",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "A City Park",
-    "author": "William Merritt Chase · c. 1887",
-    "location": "Overcast · 77°F",
-    "tags": [
-      "weather",
-      "overcast"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/72a76270-d6f4-e744-d47b-307873a8e8ff/full/3000,/0/default.jpg"
-  },
-  {
     "title": "Poppy Field (Giverny)",
     "author": "Claude Monet · 1890–91",
-    "location": "Overcast · 77°F",
+    "location": "Clear night · 76°F",
     "tags": [
       "weather",
-      "overcast"
+      "night"
     ],
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/3000,/0/default.jpg"
   },
   {
-    "title": "Landscape with Saint John on Patmos",
-    "author": "Nicolas Poussin · 1640",
-    "location": "Overcast · 77°F",
+    "title": "Equestrienne (At the Cirque Fernando)",
+    "author": "Henri de Toulouse-Lautrec · 1887–88",
+    "location": "Clear night · 76°F",
     "tags": [
       "weather",
-      "overcast"
+      "night"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/aa870b0d-5a1b-660a-6dc6-56c12109cf6e/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/65db9e21-83c3-1cc6-7240-1e1996d87f52/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "The Herring Net",
+    "author": "Winslow Homer · 1885",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Mahana no atua (Day of the God)",
+    "author": "Paul Gauguin · 1894",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Aeneas Rescuing Anchises from Burning Troy",
+    "author": "Hendrick van Steenwijck, the Younger · c. 1610",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/2a6d3782-8d79-e526-e382-b482579aff3d/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Nocturne: Blue and Gold—Southampton Water",
+    "author": "James McNeill Whistler · 1872",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Stacks of Wheat (End of Day, Autumn)",
+    "author": "Claude Monet · 1890–91",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "A Peasant Woman Digging in Front of Her Cottage",
+    "author": "Vincent van Gogh · c. 1885",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "A Sunday on La Grande Jatte — 1884",
+    "author": "Georges Seurat · 1884–86, border added 1888–89",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Charing Cross Bridge, London",
+    "author": "Claude Monet · 1901",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Stacks of Wheat (End of Summer)",
+    "author": "Claude Monet · 1890–91",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+    "author": "Claude Monet · 1877",
+    "location": "Clear night · 76°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/3000,/0/default.jpg"
   }
 ]
