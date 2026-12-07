@@ -1,0 +1,48 @@
+name: Update weather art
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # every 30 minutes
+  workflow_dispatch:          # "Run workflow" button for testing
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build wallpapers.json
+        run: |
+          cp wallpapers.json old.json 2>/dev/null || echo "[]" > old.json
+          python weather_art.py
+        env:
+          WEATHER_LAT: ${{ secrets.WEATHER_LAT }}
+          WEATHER_LON: ${{ secrets.WEATHER_LON }}
+          TEMP_UNIT: ${{ vars.TEMP_UNIT || 'fahrenheit' }}
+      - name: Copy new paintings to the images branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          ids() { grep -oE '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}' "$1" | sort -u || true; }
+          ids wallpapers.json > new.txt; ids old.json > old.txt
+          if cmp -s new.txt old.txt && git ls-remote --exit-code origin images >/dev/null; then echo "Same paintings"; exit 0; fi
+          mkdir img
+          if git fetch -q --depth 1 origin images; then git archive FETCH_HEAD | tar -x -C img; fi
+          # keep the current and previous set (TVs may still have the old feed cached)
+          for f in img/*.jpg; do [ -e "$f" ] || continue; id=$(basename "$f" .jpg); grep -qx "$id" new.txt || grep -qx "$id" old.txt || rm "$f"; done
+          while read -r id; do [ -f "img/$id.jpg" ] || curl -sSf --retry 3 -A "weather-art-feed (Projectivy Overflight)" -o "img/$id.jpg" "https://www.artic.edu/iiif/2/$id/full/3000,/0/default.jpg"; done < new.txt
+          cd img && git init -q -b images && git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898699+github-actions[bot]@users.noreply.github.com" commit -qm "Paintings for current weather"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" images
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add wallpapers.json
+          git diff --cached --quiet || git commit -m "Weather art update"
+          git push
