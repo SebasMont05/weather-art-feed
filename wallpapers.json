@@ -1,38 +1,8 @@
 [
   {
-    "title": "A Peasant Woman Digging in Front of Her Cottage",
-    "author": "Vincent van Gogh · c. 1885",
-    "location": "Clear night · 64°F",
-    "tags": [
-      "weather",
-      "night"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Landscape with Saint John on Patmos",
-    "author": "Nicolas Poussin · 1640",
-    "location": "Clear night · 64°F",
-    "tags": [
-      "weather",
-      "night"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/aa870b0d-5a1b-660a-6dc6-56c12109cf6e/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Waterloo Bridge, Gray Weather",
-    "author": "Claude Monet · 1900",
-    "location": "Clear night · 64°F",
-    "tags": [
-      "weather",
-      "night"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/3000,/0/default.jpg"
-  },
-  {
     "title": "Mahana no atua (Day of the God)",
     "author": "Paul Gauguin · 1894",
-    "location": "Clear night · 64°F",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
@@ -40,19 +10,29 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/3000,/0/default.jpg"
   },
   {
-    "title": "The Herring Net",
-    "author": "Winslow Homer · 1885",
-    "location": "Clear night · 64°F",
+    "title": "Nocturne: Blue and Gold—Southampton Water",
+    "author": "James McNeill Whistler · 1872",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Flower Girl in Holland",
+    "author": "George Hitchcock · 1887",
+    "location": "Clear night · 60°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/e72305c9-1a1c-8a36-7450-582619366338/full/3000,/0/default.jpg"
   },
   {
     "title": "The Races at Longchamp",
     "author": "Édouard Manet · 1866",
-    "location": "Clear night · 64°F",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
@@ -60,19 +40,39 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/e9ce5aca-4c34-c8dd-b8a1-91b3e3197211/full/3000,/0/default.jpg"
   },
   {
-    "title": "A Holiday",
-    "author": "Edward Henry Potthast · c. 1915",
-    "location": "Clear night · 64°F",
+    "title": "Resting",
+    "author": "Antonio Mancini · c. 1887",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a67c4473-57a4-9807-a94e-1136d3daf876/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/f117b976-3897-fbbd-7a1f-ac8a5ccbfa51/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Water Lily Pond",
+    "author": "Claude Monet · 1917–19",
+    "location": "Clear night · 60°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/7a23ad22-2044-6d7d-6315-9b101dadc559/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Landscape with Saint John on Patmos",
+    "author": "Nicolas Poussin · 1640",
+    "location": "Clear night · 60°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/aa870b0d-5a1b-660a-6dc6-56c12109cf6e/full/3000,/0/default.jpg"
   },
   {
     "title": "Barks Fleeing Before the Storm",
     "author": "Jules Dupré · 1870–75",
-    "location": "Clear night · 64°F",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
@@ -80,9 +80,19 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/80df29cd-493f-23c0-3e51-4ddc38b3f34f/full/3000,/0/default.jpg"
   },
   {
+    "title": "Poppy Field (Giverny)",
+    "author": "Claude Monet · 1890–91",
+    "location": "Clear night · 60°F",
+    "tags": [
+      "weather",
+      "night"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/3000,/0/default.jpg"
+  },
+  {
     "title": "The Home of the Heron",
     "author": "George Inness · 1893",
-    "location": "Clear night · 64°F",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
@@ -90,33 +100,23 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/0f2d999d-0173-2935-a6d0-0175bb97b2a9/full/3000,/0/default.jpg"
   },
   {
-    "title": "Final Study for \"Bathers at Asnières\"",
-    "author": "Georges Seurat · 1883",
-    "location": "Clear night · 64°F",
+    "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+    "author": "Claude Monet · 1877",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/1db67905-d421-95bf-1e91-4b60dd776886/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/3000,/0/default.jpg"
   },
   {
-    "title": "Charing Cross Bridge, London",
-    "author": "Claude Monet · 1901",
-    "location": "Clear night · 64°F",
+    "title": "The Herring Net",
+    "author": "Winslow Homer · 1885",
+    "location": "Clear night · 60°F",
     "tags": [
       "weather",
       "night"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/e9179922-f68d-34c5-481d-abf49e046863/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "A Sunday on La Grande Jatte — 1884",
-    "author": "Georges Seurat · 1884–86, border added 1888–89",
-    "location": "Clear night · 64°F",
-    "tags": [
-      "weather",
-      "night"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/3000,/0/default.jpg"
   }
 ]
