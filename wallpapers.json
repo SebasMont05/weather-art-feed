@@ -2,7 +2,7 @@
   {
     "title": "New England Country Seat",
     "author": "Artist unknown · 1800–20",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -12,7 +12,7 @@
   {
     "title": "Spring in France",
     "author": "Robert William Vonnoh · 1890",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -22,7 +22,7 @@
   {
     "title": "Woman at Her Toilette",
     "author": "Berthe Morisot · 1875–80",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -32,7 +32,7 @@
   {
     "title": "View of Pirna with the Fortress of Sonnenstein",
     "author": "Bernardo Bellotto · c. 1760",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -42,7 +42,7 @@
   {
     "title": "Triptych of the Virgin and Child with Saints",
     "author": "German · c. 1510",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -52,7 +52,7 @@
   {
     "title": "The Prairie on Fire",
     "author": "Alvan Fisher · 1827",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -60,19 +60,9 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/7951054b-f49a-6824-10ab-a3a301f39115/full/3000,/0/default.jpg"
   },
   {
-    "title": "Ink Landscape",
-    "author": "Kano Motonobu · 17th century",
-    "location": "Clear skies · 66°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/180dae61-d73b-4834-3492-6cb20582ef09/full/3000,/0/default.jpg"
-  },
-  {
     "title": "Nantasket Beach",
     "author": "Emil Carlsen · 1876",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -80,9 +70,19 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/e420a236-8068-a82f-04b2-36fe3d2c7a3d/full/3000,/0/default.jpg"
   },
   {
+    "title": "Landscape with Saint John on Patmos",
+    "author": "Nicolas Poussin · 1640",
+    "location": "Clear skies · 67°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/aa870b0d-5a1b-660a-6dc6-56c12109cf6e/full/3000,/0/default.jpg"
+  },
+  {
     "title": "On the Seine",
     "author": "Homer Dodge Martin · c. 1895",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -92,7 +92,7 @@
   {
     "title": "Magnolias on Light Blue Velvet Cloth",
     "author": "Martin Johnson Heade · 1885–95",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -102,7 +102,7 @@
   {
     "title": "The Watermill with the Great Red Roof",
     "author": "Meindert Hobbema · c. 1665",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -112,7 +112,7 @@
   {
     "title": "The Bird Catcher",
     "author": "Thomas Couture · c. 1857",
-    "location": "Clear skies · 66°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
