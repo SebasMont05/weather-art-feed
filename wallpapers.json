@@ -1,8 +1,18 @@
 [
   {
+    "title": "Catskill Mountains",
+    "author": "George Inness · 1870",
+    "location": "Clear skies · 83°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/842d212c-c755-f372-d73f-7d0581051c46/full/3000,/0/default.jpg"
+  },
+  {
     "title": "A Sunday on La Grande Jatte — 1884",
     "author": "Georges Seurat · 1884–86, border added 1888–89",
-    "location": "Clear skies · 82°F",
+    "location": "Clear skies · 83°F",
     "tags": [
       "weather",
       "clear"
@@ -10,113 +20,103 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/3000,/0/default.jpg"
   },
   {
-    "title": "View on the Grounds of a Villa near Florence",
-    "author": "Richard Parkes Bonington · 1826",
-    "location": "Clear skies · 82°F",
+    "title": "The Herring Net",
+    "author": "Winslow Homer · 1885",
+    "location": "Clear skies · 83°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/26421d10-27fc-e656-613d-12f4f2a20381/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/3000,/0/default.jpg"
   },
   {
-    "title": "Stack of Wheat (Snow Effect, Overcast Day)",
+    "title": "Mahana no atua (Day of the God)",
+    "author": "Paul Gauguin · 1894",
+    "location": "Clear skies · 83°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Souvenir of the Environs of Lake Nemi",
+    "author": "Jean Baptiste Camille Corot · 1865",
+    "location": "Clear skies · 83°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/25cae01d-82c7-7060-0070-643727437126/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Landscape: Window Overlooking the Woods",
+    "author": "Édouard Jean Vuillard · 1899",
+    "location": "Clear skies · 83°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Ink Landscape",
+    "author": "Kano Motonobu · 17th century",
+    "location": "Clear skies · 83°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/180dae61-d73b-4834-3492-6cb20582ef09/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Stacks of Wheat (End of Summer)",
     "author": "Claude Monet · 1890–91",
-    "location": "Clear skies · 82°F",
+    "location": "Clear skies · 83°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/3000,/0/default.jpg"
   },
   {
-    "title": "The Princesses",
-    "author": "Adolphe Joseph Thomas Monticelli · c. 1870",
-    "location": "Clear skies · 82°F",
+    "title": "Man with Lance Riding through the Snow",
+    "author": "Adolphe Schreyer · c. 1880",
+    "location": "Clear skies · 83°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/98349f35-f768-6a6b-3c41-c7f43207ba58/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/fa96ef54-c3b1-8f4d-390a-219f7bc64c4a/full/3000,/0/default.jpg"
   },
   {
-    "title": "Landscape with Cottages",
-    "author": "John Constable · 1809–10",
-    "location": "Clear skies · 82°F",
+    "title": "The Gulf of Salerno",
+    "author": "Joseph Wright of Derby · 1783–85",
+    "location": "Clear skies · 83°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a414da01-a3bf-85e0-53a6-9dd1918bf4c2/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/67b46720-1589-0d13-3597-f03c7b618094/full/3000,/0/default.jpg"
   },
   {
-    "title": "Hampstead, Stormy Sky",
-    "author": "Style of John Constable · 1814",
-    "location": "Clear skies · 82°F",
+    "title": "The Little Pond, Appledore",
+    "author": "Childe Hassam · 1890",
+    "location": "Clear skies · 83°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/02bc3896-bc28-57bd-c829-cc4de184c7a8/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/b4ee4891-5d7b-11ad-93df-2b64e34de991/full/3000,/0/default.jpg"
   },
   {
-    "title": "Woman at Her Toilette",
-    "author": "Berthe Morisot · 1875–80",
-    "location": "Clear skies · 82°F",
+    "title": "A Peasant Woman Digging in Front of Her Cottage",
+    "author": "Vincent van Gogh · c. 1885",
+    "location": "Clear skies · 83°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/78c80988-6524-cec7-c661-a4c0a706d06f/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "The Marsh",
-    "author": "Constant Troyon · 1840",
-    "location": "Clear skies · 82°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/7616bc53-7a4b-a7bb-0dac-131cf91aff80/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Violet and Silver—The Deep Sea",
-    "author": "James McNeill Whistler · 1893",
-    "location": "Clear skies · 82°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5f663d6c-0121-a8ca-e875-896d9857a3f3/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
-    "author": "Claude Monet · 1877",
-    "location": "Clear skies · 82°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "The Petite Creuse River",
-    "author": "Claude Monet · 1889",
-    "location": "Clear skies · 82°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Coast Scene, Bathers",
-    "author": "James McNeill Whistler · 1884–85",
-    "location": "Clear skies · 82°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5888c23a-635f-396a-117b-2223032c0201/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/3000,/0/default.jpg"
   }
 ]
