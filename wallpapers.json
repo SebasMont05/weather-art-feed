@@ -1,28 +1,8 @@
 [
   {
-    "title": "Trouville (Grey and Green, the Silver Sea)",
-    "author": "James McNeill Whistler · 1865",
-    "location": "Clear skies · 68°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/37f802ca-7831-14d6-82c6-060d825baabd/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Man with Lance Riding through the Snow",
-    "author": "Adolphe Schreyer · c. 1880",
-    "location": "Clear skies · 68°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/fa96ef54-c3b1-8f4d-390a-219f7bc64c4a/full/3000,/0/default.jpg"
-  },
-  {
     "title": "Violet and Silver—The Deep Sea",
     "author": "James McNeill Whistler · 1893",
-    "location": "Clear skies · 68°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -30,39 +10,79 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5f663d6c-0121-a8ca-e875-896d9857a3f3/full/3000,/0/default.jpg"
   },
   {
-    "title": "Ink Landscape",
-    "author": "Kano Motonobu · 17th century",
-    "location": "Clear skies · 68°F",
+    "title": "Painting with Troika",
+    "author": "Vasily Kandinsky · January 18, 1911",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/180dae61-d73b-4834-3492-6cb20582ef09/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/3000,/0/default.jpg"
   },
   {
-    "title": "Abraham's Sacrifice of Isaac",
-    "author": "David Teniers the Younger · 1654–56",
-    "location": "Clear skies · 68°F",
+    "title": "Venus and Cupid at the Forge of Vulcan",
+    "author": "Johann Michael Rottmayr · c. 1695",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/11f33728-685f-c85c-2326-cd0e42536044/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/59ce4cb2-beae-5492-0d83-345cbc0745c2/full/3000,/0/default.jpg"
   },
   {
-    "title": "The Little Pond, Appledore",
-    "author": "Childe Hassam · 1890",
-    "location": "Clear skies · 68°F",
+    "title": "Landscape",
+    "author": "Jean Baptiste Camille Corot · 1865/70",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/b4ee4891-5d7b-11ad-93df-2b64e34de991/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/1501b057-0441-f1fa-e949-298b06ec6270/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Summer in the Catskills",
+    "author": "George Inness · 1867",
+    "location": "Clear skies · 67°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/8c63372e-dfd6-ab25-cfc8-a6569f25f0c8/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Trouville (Grey and Green, the Silver Sea)",
+    "author": "James McNeill Whistler · 1865",
+    "location": "Clear skies · 67°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/37f802ca-7831-14d6-82c6-060d825baabd/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "The Herring Net",
+    "author": "Winslow Homer · 1885",
+    "location": "Clear skies · 67°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5dca7347-c6dc-24dd-d073-d705b9cdc575/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Triptych of the Virgin and Child with Saints",
+    "author": "German · c. 1510",
+    "location": "Clear skies · 67°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/6555e35a-4dc5-ad78-7cb3-372a7fc34bde/full/3000,/0/default.jpg"
   },
   {
     "title": "The Church of Overschie",
     "author": "Johan Barthold Jongkind · 1866",
-    "location": "Clear skies · 68°F",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
@@ -70,53 +90,33 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a05ed5e5-eb97-451a-9bc0-50108ab9dbe3/full/3000,/0/default.jpg"
   },
   {
-    "title": "Barks Fleeing Before the Storm",
-    "author": "Jules Dupré · 1870–75",
-    "location": "Clear skies · 68°F",
+    "title": "On the Seine",
+    "author": "Homer Dodge Martin · c. 1895",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/80df29cd-493f-23c0-3e51-4ddc38b3f34f/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/75d767b8-38ca-42af-ef70-f5960a7e86e7/full/3000,/0/default.jpg"
   },
   {
-    "title": "Waterloo Bridge, Gray Weather",
-    "author": "Claude Monet · 1900",
-    "location": "Clear skies · 68°F",
+    "title": "Point Breeze, the Estate of Joseph Napoleon Bonaparte at Bordentown, New Jersey",
+    "author": "Charles B. Lawrence · 1817–20",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/6f61a6fc-dcd8-e801-0ad8-5f7e561d91b6/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/4cdc7a89-3bd3-704c-1c16-c35576a8615a/full/3000,/0/default.jpg"
   },
   {
-    "title": "The Old Mill",
-    "author": "George Inness · 1849",
-    "location": "Clear skies · 68°F",
+    "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+    "author": "Claude Monet · 1877",
+    "location": "Clear skies · 67°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/9c2e39ad-fc3f-356e-cd98-db0038cfe8da/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "La Touques near Deauville",
-    "author": "Eugène Louis Boudin · 1883",
-    "location": "Clear skies · 68°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/8a55bdea-0087-deb5-01b2-def2d7ba27a8/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "The Gulf of Salerno",
-    "author": "Joseph Wright of Derby · 1783–85",
-    "location": "Clear skies · 68°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/67b46720-1589-0d13-3597-f03c7b618094/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/3000,/0/default.jpg"
   }
 ]
