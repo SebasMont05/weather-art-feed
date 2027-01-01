@@ -1,8 +1,38 @@
 [
   {
+    "title": "Cows in a Pond at Sunset",
+    "author": "Sanford Robinson Gifford · 1860",
+    "location": "Clear skies · 72°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/ea5875fc-48ab-037d-3eec-86ccf6e9be60/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "The Expulsion of Adam and Eve from Paradise",
+    "author": "Benjamin West · 1791, retouched 1803",
+    "location": "Clear skies · 72°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/91a0f717-5508-af8a-4cef-9cbbc790287d/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Ink Landscape",
+    "author": "Kano Motonobu · 17th century",
+    "location": "Clear skies · 72°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/180dae61-d73b-4834-3492-6cb20582ef09/full/3000,/0/default.jpg"
+  },
+  {
     "title": "Venus and Cupid",
     "author": "Alessandro Turchi · c. 1630",
-    "location": "Clear skies · 74°F",
+    "location": "Clear skies · 72°F",
     "tags": [
       "weather",
       "clear"
@@ -10,9 +40,39 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/2685ae09-bc4e-5e01-f2f6-cf41b1a75349/full/3000,/0/default.jpg"
   },
   {
+    "title": "Pasture in Normandy",
+    "author": "Constant Troyon · 1852",
+    "location": "Clear skies · 72°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/5ae91cbf-66c5-cf9b-f355-629e458cb063/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "A Sunday on La Grande Jatte — 1884",
+    "author": "Georges Seurat · 1884–86, border added 1888–89",
+    "location": "Clear skies · 72°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/3000,/0/default.jpg"
+  },
+  {
+    "title": "Landscape",
+    "author": "Eugène Blery · c. 1740",
+    "location": "Clear skies · 72°F",
+    "tags": [
+      "weather",
+      "clear"
+    ],
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a304d1a0-b3f4-5d9f-98b2-0323c0d3c89a/full/3000,/0/default.jpg"
+  },
+  {
     "title": "Catskill Mountains",
     "author": "George Inness · 1870",
-    "location": "Clear skies · 74°F",
+    "location": "Clear skies · 72°F",
     "tags": [
       "weather",
       "clear"
@@ -20,103 +80,43 @@
     "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/842d212c-c755-f372-d73f-7d0581051c46/full/3000,/0/default.jpg"
   },
   {
-    "title": "New England Country Seat",
-    "author": "Artist unknown · 1800–20",
-    "location": "Clear skies · 74°F",
+    "title": "The Little Pond, Appledore",
+    "author": "Childe Hassam · 1890",
+    "location": "Clear skies · 72°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/e10efc2c-b1a4-92c2-6180-813866c58c38/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/b4ee4891-5d7b-11ad-93df-2b64e34de991/full/3000,/0/default.jpg"
   },
   {
-    "title": "Point Breeze, the Estate of Joseph Napoleon Bonaparte at Bordentown, New Jersey",
-    "author": "Charles B. Lawrence · 1817–20",
-    "location": "Clear skies · 74°F",
+    "title": "Souvenir of the Environs of Lake Nemi",
+    "author": "Jean Baptiste Camille Corot · 1865",
+    "location": "Clear skies · 72°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/4cdc7a89-3bd3-704c-1c16-c35576a8615a/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/25cae01d-82c7-7060-0070-643727437126/full/3000,/0/default.jpg"
   },
   {
-    "title": "The Church of Overschie",
-    "author": "Johan Barthold Jongkind · 1866",
-    "location": "Clear skies · 74°F",
+    "title": "Niagara Falls in Winter",
+    "author": "Jasper Francis Cropsey · 1868",
+    "location": "Clear skies · 72°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a05ed5e5-eb97-451a-9bc0-50108ab9dbe3/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/42924282-d483-cd95-e676-52aee4bc4164/full/3000,/0/default.jpg"
   },
   {
-    "title": "The Xuehong Pavilion in a Scholar's Garden",
-    "author": "Qian Shumei · Qing dynasty (1644–1911), 1831",
-    "location": "Clear skies · 74°F",
+    "title": "The Coast of Labrador",
+    "author": "William Bradford · 1866",
+    "location": "Clear skies · 72°F",
     "tags": [
       "weather",
       "clear"
     ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/8c2c4dfd-39c8-de79-d0e7-3916f75ebf0c/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Mount Washington",
-    "author": "Winslow Homer · 1869",
-    "location": "Clear skies · 74°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/ad02b33a-4aac-03cc-88e4-7db2cc03b854/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "The Petite Creuse River",
-    "author": "Claude Monet · 1889",
-    "location": "Clear skies · 74°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Landscape with Cottages",
-    "author": "John Constable · 1809–10",
-    "location": "Clear skies · 74°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a414da01-a3bf-85e0-53a6-9dd1918bf4c2/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Stack of Wheat (Snow Effect, Overcast Day)",
-    "author": "Claude Monet · 1890–91",
-    "location": "Clear skies · 74°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Nocturne: Blue and Gold—Southampton Water",
-    "author": "James McNeill Whistler · 1872",
-    "location": "Clear skies · 74°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/50034c7f-ce51-00f1-430e-a6f7efc233fc/full/3000,/0/default.jpg"
-  },
-  {
-    "title": "Painting with Troika",
-    "author": "Vasily Kandinsky · January 18, 1911",
-    "location": "Clear skies · 74°F",
-    "tags": [
-      "weather",
-      "clear"
-    ],
-    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/3000,/0/default.jpg"
+    "url_img": "https://i0.wp.com/www.artic.edu/iiif/2/4c5abec2-d94f-9afa-b689-de4dc93791f2/full/3000,/0/default.jpg"
   }
 ]
